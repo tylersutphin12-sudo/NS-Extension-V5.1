@@ -1,0 +1,5 @@
+1. Load this folder in Chrome using Load unpacked
+2. Select NoScroll-RELEASE directly
+3. Verify manifest.json is in the root
+4. Zip this folder for tester sharing if needed
+5. Upload the contents of this folder to GitHub if using file-drop upload
